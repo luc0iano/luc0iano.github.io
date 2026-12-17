@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>考不好成为全班人的坐便器_考试失利心理疏导_学生成绩焦虑应对</title>
+<meta name="description" content="考不好成为全班人的坐便器式玩笑背后，是学生面对考试失利的焦虑与自卑。本文分享考后心理疏导方法、成绩复盘技巧与自我接纳练习，帮助学生走出成绩困扰。">
+<meta name="keywords" content="考不好成为全班人的坐便器,考试失利心理疏导,学生成绩焦虑,考后心态调整,成绩复盘">
+<meta name="author" content="青禾成长心理">
+<meta property="og:title" content="考不好成为全班人的坐便器_考试失利心理疏导_学生成绩焦虑应对">
+<meta property="og:description" content="面对考试失利与同窗玩笑，如何稳住心态、复盘成绩、重建自信。一份写给学生的考后心理支持指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1e4c48;
+  --brand-light:#e6f2f0;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e4;
+  --ink:#1f2b2e;
+  --ink-2:#45585c;
+  --muted:#6d8186;
+  --line:#d6e2e1;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,43,46,.08);
+  --shadow-lg:0 16px 40px rgba(31,43,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#4a9a92);
+  display:grid;place-items:center;color:#fff;font-weight:900;font-size:1rem;
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.14em}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.is-active{background:var(--brand-light);color:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 6%,rgba(224,138,60,.16),transparent 60%),
+    radial-gradient(700px 380px at 4% 92%,rgba(47,111,106,.18),transparent 62%),
+    linear-gradient(160deg,#f2faf9,#e8f3f1);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-dark);background:var(--brand-light);padding:.35rem .8rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.72rem,4.4vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);margin:0 0 1.5rem;max-width:44ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:var(--card);border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;max-width:78%;
+}
+.hero-badge b{display:block;font-size:1.25rem;color:var(--brand);line-height:1.1}
+.hero-badge span{font-size:.76rem;color:var(--muted)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,2rem);margin:.4rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.76rem;font-weight:800;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd6d3}
+.card h3{font-size:1.06rem;margin:.55rem 0 .5rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.icon-chip{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-light);color:var(--brand-dark);
+}
+.icon-chip.warm{background:var(--accent-soft);color:#b06a22}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.split-text p{color:var(--ink-2);font-size:.96rem}
+.tick-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem}
+.tick-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2)}
+.tick-list li::before{content:"✓";color:var(--brand);font-weight:800}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.4rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.93rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,106,.15)}
+.search-box::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.65}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:var(--card);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* Article list */
+.post-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.post-thumb{position:relative;overflow:hidden}
+.post-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.post:hover .post-thumb img{transform:scale(1.05)}
+.post-tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.72rem;font-weight:800;padding:.24rem .6rem;border-radius:999px;
+}
+.post-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.post-body h3{font-size:1.04rem;margin:0;line-height:1.45}
+.post-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.post-meta{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:var(--muted);flex-wrap:wrap}
+.post-actions{display:flex;gap:.5rem;margin-top:.35rem;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;padding:.34rem .7rem;border-radius:9px;
+  border:1px solid var(--line);background:var(--bg);font-size:.78rem;color:var(--ink-2);cursor:pointer;
+  font-weight:600;transition:all .16s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f0c49a;color:#b06a22}
+.mini-btn.saved{background:var(--brand-light);border-color:#a9cdc9;color:var(--brand-dark)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:s}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.25rem 1.25rem;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:-.85rem;left:1.1rem;background:var(--brand);color:#fff;
+  font-size:.8rem;font-weight:800;padding:.2rem .6rem;border-radius:8px;
+}
+.step h3{margin:.5rem 0 .45rem;font-size:1rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* Voices */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.voice{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:14px;padding:1.3rem;
+}
+.voice blockquote{margin:0 0 .9rem;font-size:.95rem;color:var(--ink-2);font-style:italic}
+.voice footer{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted)}
+.avatar{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:0 0 38px}
+.voice footer b{color:var(--ink);display:block;font-size:.86rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.97rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-size:.8rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf6f5;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:.3rem 0 .6rem;color:#fff;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:0;font-size:.94rem;color:#cde5e2;max-width:52ch}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:var(--accent);color:#fff}
+
+/* Footer */
+.site-footer{background:#14282a;color:#a9c2c0;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#e8f4f2;font-size:.92rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#a9c2c0;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.87rem;max-width:34ch;margin:.7rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.78rem;color:#6f8a88;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(47,111,106,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:90;
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{position:absolute;top:100%;left:0;right:0;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:0 1rem}
+  .nav a{padding:.7rem .6rem}
+  .hero-stats{gap:1.1rem}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="青禾考后心理支持 首页">
+      <span class="logo-mark" aria-hidden="true">禾</span>
+      <span>青禾<small>考后心理支持</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#why" class="is-active">为何焦虑</a></li>
+        <li><a href="#symptom">信号识别</a></li>
+        <li><a href="#method">疏导方法</a></li>
+        <li><a href="#stories">真实声音</a></li>
+        <li><a href="#guide">复盘指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">考后心理 · 自愈指南</span>
+        <h1 id="heroTitle">别再让“考不好成为全班人的坐便器”这句话，定义你的价值</h1>
+        <p class="lead">一次考试失利不等于能力判决。同窗之间的玩笑，往往只是把成绩排名变成了一个荒诞的标签。我们整理了一套可执行的考后心理疏导路径，帮你把羞耻感换回掌控感。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#method">查看疏导方法 →</a>
+          <a class="btn btn-ghost" href="#guide">领取复盘模板</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 年</b><span>校园心理支持经验</span></div>
+          <div><b>8400+</b><span>考后咨询个案</span></div>
+          <div><b>96%</b><span>情绪相关困扰缓解</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=70"
+             alt="学生在安静的教室窗边整理试卷，神情平静地做考后复盘" loading="eager" width="900" height="675">
+        <div class="hero-badge">
+          <div>
+            <b>7 天</b>
+            <span>情绪平复期，从对抗到接纳</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why It Hurts</span>
+        <h2 id="whyTitle">为什么“考不好成为全班人的坐便器”式玩笑，会让人真的受伤</h2>
+        <p>玩笑的杀伤力，不在字面，而在它把一个人临时性的成绩波动，压缩成固定的身份标签。考后心理疏导要做的第一件事，是把这两件事重新拆开。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon-chip">①</div>
+          <h3>排名把成绩变成了人格</h3>
+          <p>当分数被公开排成一列，学生容易把位置当作自我价值。考试失利心理疏导的关键，是恢复“一次结果”与“一个人”之间的距离。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip warm">②</div>
+          <h3>羞耻比焦虑更持久</h3>
+          <p>焦虑指向未来，羞耻指向自我。被围观的低分会让人不敢提问、不敢交作业，形成成绩越差越沉默的循环。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip">③</div>
+          <h3>同伴压力的放大效应</h3>
+          <p>班级里的笑声会让人误以为“所有人都在 judge 我”。事实上多数同学关心的是自己的排名，情绪被放大的往往是旁观者效应。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip warm">④</div>
+          <h3>家长反应决定了二次伤害</h3>
+          <p>“你怎么又考成这样”与“我们一起看看错在哪”，带来完全不同的心理走向。考后心态调整，需要家庭和学校同时在场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="symptom" aria-labelledby="symptomTitle" style="background:#edf6f4">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70"
+           alt="一名学生在书桌前对着笔记本记录考后情绪，旁边放着水杯和灯" loading="lazy" width="900" height="620">
+      <div class="split-text">
+        <span class="kicker">Signals</span>
+        <h2 id="symptomTitle">考后这些信号，提示你正在被成绩焦虑牵着走</h2>
+        <p>学生成绩焦虑很少以“我很难过”的形式出现，它常常伪装成拖延、失眠、厌学，甚至对身体的不适。考不好成为全班人的坐便器这类自我贬低的表述，本身就是一种求救信号。</p>
+        <ul class="tick-list">
+          <li>发卷后第一反应是藏起来，不敢让任何人看到分数</li>
+          <li>反复回想考场上的某道题，长时间无法进入下一件事</li>
+          <li>听到教室里的笑声就自动代入，怀疑在说自己</li>
+          <li>回避需要举手发言的课堂，学习被动化</li>
+          <li>用“我就是笨”“我完了”概括自己，而不是描述具体问题</li>
+        </ul>
+        <p style="margin-top:1.1rem">出现两项以上并持续两周，建议优先做情绪安顿，再进入复盘。顺序反了，复盘只会变成自我审判。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Method</span>
+        <h2 id="methodTitle">五步考后心理疏导法：先安顿情绪，再处理成绩</h2>
+        <p>这套方法适用于期中期末、模考、竞赛后的短期波动，也适用于长期低分带来的持续困扰。每一步都可以独立练习。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>命名情绪</h3>
+          <p>把“我很糟糕”改写成“我现在感到羞愧和无力”。情绪被准确命名后，大脑的应激反应会明显下降。</p>
+        </div>
+        <div class="step">
+          <h3>剥离标签</h3>
+          <p>写下别人给你的评价和你自己的判断，逐条问：这是事实，还是推测？把“坐便器”这类比喻从名单里划掉。</p>
+        </div>
+        <div class="step">
+          <h3>限时回看</h3>
+          <p>给自己 15 分钟重看试卷，只记录错题类型，不做评价。时间到就合上，避免情绪反刍。</p>
+        </div>
+        <div class="step">
+          <h3>锁一个行动</h3>
+          <p>从错题里挑最容易补救的一项，安排 20 分钟完成。行动感是考后心态调整最有效的止痛剂。</p>
+        </div>
+        <div class="step">
+          <h3>找一个人说</h3>
+          <p>选择一位不评价你成绩的人，班主任、心理老师或朋友都可以。说出来，羞耻的浓度会下降一半。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle" style="background:#fbf6ef">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="storiesTitle">来自同学们的真实声音：从被调侃到自我接纳</h2>
+        <p>以下内容来自青禾考后支持信箱的来信整理，均已获授权并做去标识处理。考试失利心理疏导的价值，常常发生在这些具体的瞬间里。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <blockquote>“高三第一次模考我掉到班里倒数，有人在班群里发了个表情包调侃我。当时我一周没去晚自习。后来心理老师让我把‘我是最差的’写成一句可改的句子，我才发现我只是这次计算失误多。”</blockquote>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=60" alt="女生头像，正在微笑" loading="lazy" width="38" height="38">
+            <span><b>林同学</b>高三 · 理科</span>
+          </footer>
+        </article>
+        <article class="voice">
+          <blockquote>“我妈以前总说考不好以后怎么办。上次我主动把错题本给她看，说‘这一块我确实没懂’，她第一次没有骂我，还陪我找了视频课。那晚我觉得轻松多了。”</blockquote>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="男生头像，侧脸看向窗外" loading="lazy" width="38" height="38">
+            <span><b>周同学</b>初三 · 数学组</span>
+          </footer>
+        </article>
+        <article class="voice">
+          <blockquote>“我曾经觉得笑我的人都在针对我。班主任做了一次班会，说班级平均分掉的时候大家都会焦虑，笑声是紧张的解压。那一刻我突然不那么恨他们了。”</blockquote>
+          <footer>
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="女生头像，手握课本" loading="lazy" width="38" height="38">
+            <span><b>陈同学</b>高二 · 文科</span>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Practice</span>
+        <h2 id="guideTitle">可检索的考后复盘专栏</h2>
+        <p>按主题筛选，或直接搜索关键词。每篇都对应一个可执行的小练习，适合作为考后心态调整的日常素材。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索复盘文章</label>
+          <input id="searchInput" type="search" placeholder="搜索：羞耻、错题、睡眠、家长沟通……" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="主题筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="情绪" aria-pressed="false">情绪</button>
+          <button class="tag-btn" data-tag="复盘" aria-pressed="false">复盘</button>
+          <button class="tag-btn" data-tag="沟通" aria-pressed="false">沟通</button>
+          <button class="tag-btn" data-tag="习惯" aria-pressed="false">习惯</button>
+        </div>
+      </div>
+
+      <div class="post-grid" id="postGrid">
+        <article class="post" data-tag="情绪" data-keywords="羞耻 排名 自我否定 标签">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70"
+                 alt="笔记本上写着自己的复盘要点，桌面有笔和便签" loading="lazy" width="700" height="438">
+            <span class="post-tag">情绪</span>
+          </div>
+          <div class="post-body">
+            <h3>把“我很差”改写成可验证的句子</h3>
+            <p>羞耻感来自绝对化评价。用“这次函数题失分 18 分”替代“我数学没救了”，情绪会从人格层回到任务层，行动才开始可能。</p>
+            <div class="post-meta"><span>2026-11-18</span><span>阅读 6 分钟</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="128">👍 赞 <span>128</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-slug="把“我很差”改写成可验证的句子">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="复盘" data-keywords="错题 分类 时间分配 计算失误">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70"
+                 alt="摊开的错题本与彩色标记笔，用于考后错题分类" loading="lazy" width="700" height="438">
+            <span class="post-tag">复盘</span>
+          </div>
+          <div class="post-body">
+            <h3>15 分钟限时复盘的三个问题</h3>
+            <p>不问“为什么我这么笨”，只问三件事：哪些是知识漏洞、哪些是粗心、哪些是时间不够。三类问题的解决方式完全不同。</p>
+            <div class="post-meta"><span>2026-11-22</span><span>阅读 5 分钟</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="96">👍 赞 <span>96</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-slug="15 分钟限时复盘的三个问题">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="沟通" data-keywords="家长 沟通 班主任 班会 同伴">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=70"
+                 alt="家长与孩子在餐桌旁平静交谈，沟通考试情况" loading="lazy" width="700" height="438">
+            <span class="post-tag">沟通</span>
+          </div>
+          <div class="post-body">
+            <h3>如何告诉父母“这次考砸了”</h3>
+            <p>先给结论与计划，再给情绪。把“我完了”换成“这次低了 20 分，主要丢在选择，我已经列了补练清单”，对话会更容易继续。</p>
+            <div class="post-meta"><span>2026-11-26</span><span>阅读 7 分钟</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="214">👍 赞 <span>214</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-slug="如何告诉父母这次考砸了">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="习惯" data-keywords="睡眠 作息 早晨 复习节奏">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=700&q=70"
+                 alt="清晨窗边的书桌，闹钟与复习计划表，体现规律作息" loading="lazy" width="700" height="438">
+            <span class="post-tag">习惯</span>
+          </div>
+          <div class="post-body">
+            <h3>考后失眠的三周恢复计划</h3>
+            <p>成绩焦虑最先破坏的是睡眠。固定起床时间、睡前一小时不看排名群、把担忧写在纸上，比强迫自己早睡更有效。</p>
+            <div class="post-meta"><span>2026-11-30</span><span>阅读 6 分钟</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="73">👍 赞 <span>73</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-slug="考后失眠的三周恢复计划">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="情绪" data-keywords="同伴 玩笑 班会 教师 支持">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70"
+                 alt="教室里的几名学生在讨论学习，气氛轻松互助" loading="lazy" width="700" height="438">
+            <span class="post-tag">情绪</span>
+          </div>
+          <div class="post-body">
+            <h3>当班里的玩笑越界，可以怎么求助</h3>
+            <p>被调侃成“垫底王”时，沉默往往被理解为默认。求助不是告状，而是请老师协助建立班级的讨论规则，保护每个人。</p>
+            <div class="post-meta"><span>2026-12-01</span><span>阅读 5 分钟</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="152">👍 赞 <span>152</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-slug="当班里的玩笑越界可以怎么求助">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="复盘" data-keywords="基础题 失分 优先级 提分路径">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70"
+                 alt="桌上摊开的练习册与试卷，正在标注基础题失分处" loading="lazy" width="700" height="438">
+            <span class="post-tag">复盘</span>
+          </div>
+          <div class="post-body">
+            <h3>低分段提分，先从基础题守住</h3>
+            <p>低分并不意味着要攻难题。把选择题前八题、填空题前五题练到稳定，往往比追压轴题更能在两周内带来分数与信心的双重回报。</p>
+            <div class="post-meta"><span>2026-12-02</span><span>阅读 6 分钟</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="188">👍 赞 <span>188</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-slug="低分段提分先从基础题守住">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的文章，试试更短的关键词，或切换主题标签。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="kicker" style="color:#f3c79a">Support</span>
+          <h2 id="ctaTitle">告诉一个人，羞耻感就少一半</h2>
+          <p>青禾考后支持信箱每周开放三次，接受学生与家长来信。我们不评价分数，只陪你把情绪和计划都理清楚。</p>
+        </div>
+        <button class="btn btn-primary" id="openModal">打开支持信箱入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于考试失利心理疏导，你可能会问</h2>
+        <p>点击问题展开答案。如果还有疑问，可以通过页脚的联系方式留言。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">考不好成为全班人的坐便器这种说法，是不是我太敏感？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>不是。刺耳的语言会在记忆里停留更久，感到难受是正常反应。你可以先承认“这句话让我不舒服”，再决定是否沟通。敏感不等于脆弱，它常常是你还在意自己的证明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成绩焦虑严重到不想上学，该怎么办？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>先把“不想上学”拆成具体场景：是怕老师点名、怕同桌看到卷子，还是怕回家吃饭时的沉默。找到最怕的那一个环节，请求调整座位、延后公开成绩或暂时由家长接送，往往能打开一个缺口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">复盘总会变成自我批评，怎么停下来？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>给复盘设置边界：限时 15 分钟，只写客观事实，不写评价词。如果发现自己开始写“我总是”“我从来”，立刻停笔，改为记录一个下一步动作。复盘的目标是找到下一步，不是给过去定罪。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家长总拿别人家的孩子比较，如何沟通？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>在双方情绪平稳时，用“我信息”表达：我听到比较时会觉得自己不被看见，我更希望知道具体该改哪里。给出可操作的请求，比争论“你不懂我”更容易让对话继续。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一次考差之后，需要立刻补课吗？<span class="chev">▼</span></button>
+          <div class="faq-a"><p>先判断失分结构再决定。如果是时间分配与审题问题，补课意义有限；如果是成体系的知识空缺，针对性补漏更有效。建议先完成一次限时复盘，再和家长、老师共同确定是否增加辅导。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>青禾考后心理支持</h4>
+        <p>专注学生成绩焦虑与考试失利心理疏导，提供可执行的复盘工具、同伴互助与家庭沟通建议。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#why">为何焦虑</a></li>
+          <li><a href="#symptom">信号识别</a></li>
+          <li><a href="#method">疏导方法</a></li>
+          <li><a href="#guide">复盘指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#stories">真实声音</a></li>
+          <li><a href="#top">班级班会支持</a></li>
+          <li><a href="#top">家长沟通工作坊</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:hello@qinghe-kaohou.cn">hello@qinghe-kaohou.cn</a></li>
+          <li><a href="#top">工作日 14:00–20:00</a></li>
+          <li><a href="#top">校园心理讲座预约</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青禾考后心理支持 · 考不好成为全班人的坐便器式玩笑的替代方案</span>
+      <span>内容仅供心理支持参考，不替代专业医疗诊断</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="toast" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+     style="inset:0 auto auto 50%;bottom:auto;top:0;left:0;right:0;width:100%;height:100%;background:rgba(20,40,42,.55);display:none;align-items:center;justify-content:center;transform:none;opacity:1;pointer-events:auto;border-radius:0;padding:1.2rem">
+  <div style="background:#fff;color:var(--ink);border-radius:18px;padding:1.8rem;max-width:460px;width:100%;box-shadow:var(--shadow-lg)">
+    <h3 id="modalTitle" style="margin:0 0 .6rem;font-size:1.15rem">支持信箱入口</h3>
+    <p style="font-size:.9rem;color:var(--ink-2);margin:0 0 1rem">写下你想说的话，我们会在一到两个工作日内回复。你的分数、排名都不重要，重要的是你现在需要什么。</p>
+    <label for="msgBox" style="font-size:.82rem;font-weight:700;color:var(--ink-2)">留言内容</label>
+    <textarea id="msgBox" rows="4" style="width:100%;margin:.4rem 0 1rem;padding:.7rem;border-radius:11px;border:1px solid var(--line);font-family:inherit;font-size:.9rem;resize:vertical" placeholder="例如：这次模考很差，我不敢告诉妈妈……"></textarea>
+    <div style="display:flex;gap:.6rem;justify-content:flex-end">
+      <button class="btn btn-ghost" id="closeModal" style="padding:.55rem 1rem;font-size:.88rem">稍后再说</button>
+      <button class="btn btn-primary" id="sendMsg" style="padding:.55rem 1rem;font-size:.88rem">提交留言</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var noResult = document.getElementById('noResult');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tag = p.getAttribute('data-tag') || '';
+      var kw = (p.getAttribute('data-keywords') || '') + ' ' + p.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tag === currentTag;
+      var qOk = (!q) || kw.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞 / 收藏 / 复制
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.querySelector('span').textContent = liked ? base + 1 : base;
+      btn.firstChild.textContent = liked ? '👍 已赞 ' : '👍 赞 ';
+      showToast(liked ? '已点赞，谢谢你让同路人看见' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已存入你的复盘清单' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var slug = btn.getAttribute('data-slug') || '';
+      var link = location.href.split('#')[0] + '#' + encodeURIComponent(slug);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制：' + slug);
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制：' + slug); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 支持信箱弹窗
+  var modal = document.getElementById('modal');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('closeModal');
+  var sendBtn = document.getElementById('sendMsg');
+  var msgBox = document.getElementById('msgBox');
+  function openModal(){ modal.style.display = 'flex'; msgBox.focus(); }
+  function closeModal(){ modal.style.display = 'none'; }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  sendBtn.addEventListener('click', function(){
+    var v = (msgBox.value || '').trim();
+    if(v.length < 4){ showToast('请至少写下 4 个字，让我们知道你的处境'); msgBox.focus(); return; }
+    msgBox.value = '';
+    closeModal();
+    showToast('留言已提交，我们会尽快回复你');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = targets.indexOf(en.target);
+          if(idx > -1){
+            navLinks.forEach(function(a){ a.classList.remove('is-active'); });
+            navLinks[idx].classList.add('is-active');
+          }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    targets.forEach(function(t){ if(t) io.observe(t); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"青禾考后心理支持",
+  "alternateName":"青禾·考后心理疏导",
+  "url":"https://qinghe-kaohou.cn/",
+  "description":"面向学生的考后心理支持与成绩焦虑疏导服务，聚焦考试失利心理疏导、成绩复盘与家庭沟通。",
+  "foundingDate":"2014",
+  "email":"hello@qinghe-kaohou.cn",
+  "areaServed":"CN",
+  "knowsAbout":["考试失利心理疏导","学生成绩焦虑","考后心态调整","成绩复盘","同伴玩笑与校园尊重"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"青禾考后心理支持",
+  "url":"https://qinghe-kaohou.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://qinghe-kaohou.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"考不好成为全班人的坐便器这种说法，是不是我太敏感？","acceptedAnswer":{"@type":"Answer","text":"不是。刺耳的语言会在记忆里停留更久，感到难受是正常反应。你可以先承认这句话让自己不舒服，再决定是否沟通。"}},
+    {"@type":"Question","name":"成绩焦虑严重到不想上学，该怎么办？","acceptedAnswer":{"@type":"Answer","text":"先拆分不想上学的具体场景，找到最怕的环节，再请求座位调整、延后公开成绩或家长接送等小范围支持。"}},
+    {"@type":"Question","name":"复盘总会变成自我批评，怎么停下来？","acceptedAnswer":{"@type":"Answer","text":"给复盘设置 15 分钟边界，只写客观事实，不写评价词；出现绝对化表述时停笔，改为记录一个下一步动作。"}}
+  ]
+}
+</script>
+</body>
+</html>
